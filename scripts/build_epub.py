@@ -386,6 +386,44 @@ def section_doc(sec):
     return page_doc(doc_title(sec), head + "\n".join(body) + notes.html())
 
 
+def index_doc(page_file):
+    """The index as printed, each page number linked to its page."""
+    linked = 0
+
+    def link(m):
+        nonlocal linked
+        n = m.group(1)
+        if n not in page_file:
+            sys.exit(f"index: page {n} is not in the book")
+        linked += 1
+        return f'<a class="idx-link" href="{page_file[n]}#p{n}">{n}</a>'
+
+    rows, letters, letter = [], [], None
+    marks = ""
+    src = re.sub(r"<!--(?! Page \d+ -->).*?-->", "", INDEX_MD.read_text(encoding="utf-8"), flags=re.S)
+    for line in src.splitlines():
+        m = re.match(r"<!-- Page (\d+) -->", line)
+        if m:
+            marks += pb(page_label(int(m.group(1))))
+            continue
+        if not line or line.startswith("<!--"):
+            continue
+        c = re.sub(r"^[‘*]+", "", line)[0].upper().replace("Ā", "A").replace("Ö", "O")
+        if c != letter:
+            letter = c
+            letters.append(c)
+            rows.append(f'<h2 class="idx-letter" id="idx-{c}">{c}</h2>')
+        body = typeset(line)
+        body = re.sub(r"(?<=\d)-(?=\d)", "–", body)                         # ranges: 183–90
+        body = re.sub(r"(?<![\w.;&#–])(\d{1,3})(?!\w)", link, body)        # a range links its first page
+        rows.append(f'<p class="idx-entry">{marks}{body}</p>')
+        marks = ""
+    out = [header("Index"),
+           '<p class="readers-note first">The book’s index. Tap a page number to go to that page.</p>',
+           '<p class="az-bar">' + " ".join(f'<a href="#idx-{c}">{c}</a>' for c in letters) + "</p>", *rows]
+    return page_doc("Index", "\n".join(out)), linked
+
+
 def title_page():
     return page_doc("The Idea of the Holy", f"""<div class="title-page" epub:type="titlepage">
   <p class="edition-tag">{pb("i")}1923 · Anamnesis Edition</p>
@@ -584,8 +622,13 @@ def main():
     nnotes = len(USED)
     if sorted(USED) != sorted(ALL_NOTES) or USED != sorted(USED):
         sys.exit(f"notes without a reference: {sorted(set(ALL_NOTES) - set(USED))}")
+    nlinks = 0
     if has_index:
-        sys.exit("the index is ready: build its page here")
+        page_file = {}
+        for f, x in docs.items():
+            for l in re.findall(r'<span class="pb" id="p([^"]+)"', x):
+                page_file[l] = f
+        docs["index.xhtml"], nlinks = index_doc(page_file)
     docs["about.xhtml"] = about_page()
 
     page_targets = []
@@ -623,7 +666,7 @@ def main():
             z.write(COVER, f"OEBPS/images/{img}", compress_type=zipfile.ZIP_STORED)
     tmp.replace(OUT)
     print(f"Built {OUT.relative_to(ROOT)} ({OUT.stat().st_size / 1e6:.1f} MB): {len(secs)} sections, "
-          f"{nnotes} notes, {len(page_targets)} page markers")
+          f"{nnotes} notes, {len(page_targets)} page markers, {nlinks} index links")
 
 
 if __name__ == "__main__":

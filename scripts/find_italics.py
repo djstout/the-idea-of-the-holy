@@ -226,6 +226,7 @@ def main():
     # an italic phrase that opens a quotation closes after its closing quote: *The Analysis of ‘Tremendum’*
     text = re.sub(r"\*([^*\n]*‘[^’*\n]*)\*’", r"*\1’*", text)
     text = re.sub(r"\*(op\. cit|loc\. cit)\*\.", r"*\1.*", text)      # the stop of op. cit. is italic too
+    text = re.sub(r"\b(idea|feeling) x\b", r"\1 *x*", text)       # the letters of Chapter VII's law, italic as y is
     OUT.write_text(text, encoding="utf-8")
     LIST.write_text("# Italics found on the scan\n\nBy scripts/find_italics.py from the slant of each word. Mark a wrong "
                     "row `drop`, add a missed phrase as `keep`.\n\n| PDF | phrase | found | mark |\n|---|---|---|---|\n"

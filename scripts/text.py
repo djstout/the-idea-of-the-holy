@@ -21,4 +21,6 @@ def load():
         if n != 1:
             sys.exit(f"proofreading.py: page {p}: {old!r} found {n} times")
         pages[p] = pages[p].replace(old, new)
+    for p in pages:
+        pages[p] = pages[p].replace("‘‘", "“")       # the book's opening double quote, which every reading split
     return pages

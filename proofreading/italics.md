@@ -51,7 +51,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 26 | synthetic |  |  |
 | 27 | quality |  |  |
 | 29 | ineffabile |  |  |
-| 29 | in |  |  |
+| 29 | in |  | drop |
 | 29 | holy, sacred |  |  |
 | 29 | perfectly moral |  |  |
 | 30 | only |  |  |
@@ -113,7 +113,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 43 | for |  |  |
 | 44 | The element of ‘Overpoweringness |  |  |
 | 44 | majestas |  |  |
-| 44 | We |  |  |
+| 44 | We |  | drop |
 | 44 | object |  |  |
 | 44 | being conditioned |  |  |
 | 44 | The Threshold of Religion |  |  |
@@ -177,7 +177,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 66 | sublime |  |  |
 | 66 | unauswickelbar |  |  |
 | 67 | The Law of the Association of Feelings |  |  |
-| 67 | As |  |  |
+| 67 | As |  | drop |
 | 67 | y |  |  |
 | 67 | y |  |  |
 | 68 | y |  |  |
@@ -244,9 +244,9 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 88 | Indirect Means |  |  |
 | 89 | Critique of Judgement |  |  |
 | 89 | tremendum |  |  |
-| 89 | We |  |  |
+| 89 | We |  | drop |
 | 89 | mysterium |  |  |
-| 89 | is |  |  |
+| 89 | is |  | drop |
 | 89 | miracle |  |  |
 | 89 | a priori |  |  |
 | 89 | mutandis |  |  |
@@ -274,7 +274,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 100 | the selfsame |  |  |
 | 100 | Das Werden des Gottesglaubens |  |  |
 | 101 | religious |  |  |
-| 101 | g |  |  |
+| 101 | g |  | drop |
 | 101 | Die Religion in Geschichte und Gegenwart |  |  |
 | 102 | par excellence |  |  |
 | 102 | living |  |  |
@@ -300,7 +300,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 107 | Berufs-Tragik |  |  |
 | 107 | Hinter Pflug und Schraubstock |  |  |
 | 109 | of the Kingdom |  |  |
-| 109 | As |  |  |
+| 109 | As |  | drop |
 | 110 | teaching |  |  |
 | 110 | not |  |  |
 | 111 | destroy both soul and body in hell |  |  |
@@ -310,7 +310,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 112 | *mysterium* ⟨tremendum⟩—that |  | keep |
 | 114 | nature |  |  |
 | 115 | unto salvation |  |  |
-| 115 | is |  |  |
+| 115 | is |  | drop |
 | 115 | experienced |  |  |
 | 115 | did |  |  |
 | 115 | either |  |  |
@@ -332,7 +332,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 122 | philosophy |  |  |
 | 122 | impossible |  |  |
 | 122 | Timaeus |  |  |
-| 122 | For |  |  |
+| 122 | For |  | drop |
 | 122 | Plato |  |  |
 | 123 | De Ira Dei |  |  |
 | 124 | metu |  |  |
@@ -604,6 +604,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 196 | in principle |  |  |
 | 196 | y |  |  |
 | 196 | contemplation |  |  |
+| 196 | x |  | keep |
 | 197 | Ahndung |  |  |
 | 201 | speculum aeterni Patris |  |  |
 | 201 | the guiltless suffering of the righteous |  |  |
@@ -667,8 +668,8 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 213 | Short Form of the Ten Commandments, the Creed, and the Lord’s Prayer |  |  |
 | 213 | incomprehensible |  |  |
 | 214 | Contra Eunomium |  |  |
-| 214 | S |  |  |
-| 214 | Gr |  |  |
+| 214 | S |  | drop |
+| 214 | Gr |  | drop |
 | 214 | tremendum |  |  |
 | 215 | tremendum |  |  |
 | 215 | Example of ‘numinous’ poetry |  | drop |
@@ -676,10 +677,10 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 215 | Bhagavad-Gītā |  | drop |
 | 215 | Marcion |  | drop |
 | 217 | The Numinous in Hymn and Liturgy |  | drop |
-| 217 | A |  |  |
+| 217 | A |  | drop |
 | 218 | third |  |  |
 | 218 | ubekēn tēn pachdekā |  |  |
-| 218 | So |  |  |
+| 218 | So |  | drop |
 | 218 | (⟨ēmātekā⟩) |  | keep |
 | 219 | Hu |  |  |
 | 219 | hus |  |  |
@@ -705,7 +706,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 221 | Unding |  |  |
 | 221 | ungeheuer |  |  |
 | 221 | mutatis mutandis |  |  |
-| 221 | ds |  |  |
+| 221 | ās |  |  |
 | 221 | Om |  |  |
 | 221 | (⟨Wunderding⟩) |  | keep |
 | 221 | ‘⟨Yakṣa⟩’, like |  | keep |

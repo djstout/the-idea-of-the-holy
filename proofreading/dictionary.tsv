@@ -2783,6 +2783,7 @@ epicureans	yes
 epicurei	no
 epigenesis	yes
 epigenetic	yes
+epigraph	yes
 epistles	yes
 epitome	yes
 epoch	yes
@@ -4509,6 +4510,7 @@ ita	yes
 italian	yes
 italics	yes
 itaque	no
+item	yes
 itis	no
 its	yes
 itself	yes

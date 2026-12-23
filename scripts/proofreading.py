@@ -149,4 +149,13 @@ PROOFREADING = [
     (219, "An ‘aš-carya’", "An ‘āš-carya’"),
     (219, "forms a-kăra,", "forms ā-kāra,"),
     (246, "As e’ er beneath", "As e’er beneath"),
+    (45, "various incontent.", "various in content."),     # set tight, but two words
+    (221, "the particle ds, it", "the particle ās, it"),
+    (196, "the elements a and y", "the elements x and y"),
 ]
+
+# Misprints in the book, corrected in this edition (listed in proofreading/book-errors.md and the note on the text)
+MISPRINTS = [
+    (120, "the ‘absoluté reason’", "the ‘absolute reason’"),
+]
+PROOFREADING += MISPRINTS
