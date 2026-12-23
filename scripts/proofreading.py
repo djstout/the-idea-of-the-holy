@@ -140,6 +140,7 @@ PROOFREADING = [
     (199, "• Messiahship ‘—", "‘Messiahship’—"),
     (235, "and ‘seraphici’ 4 such", "and ‘seraphici’, such"),
     (65, "howe’ er", "howe’er"),
+    (22, "? Sir William Watson", "2 Sir William Watson"),      # the note's figure
     (174, "Fries’ sche Religionsphilosophie", "Fries’sche Religionsphilosophie"),
     (219, "(a, oh, ha)", "(ā, oh, hā)"),
     (157, "expression Ahwra-mazda", "expression Ahura-mazda"),

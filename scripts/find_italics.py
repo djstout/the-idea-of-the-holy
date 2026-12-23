@@ -223,6 +223,8 @@ def main():
     # the priori and misses the a
     text = re.sub(r"(?<![‘*\w])a \*(priori|posteriori)\*", r"*a \1*", text)
     text = re.sub(r"(?<![‘*\w])a (priori|posteriori)(?![’*\w])", r"*a \1*", text)
+    # an italic phrase that opens a quotation closes after its closing quote: *The Analysis of ‘Tremendum’*
+    text = re.sub(r"\*([^*\n]*‘[^’*\n]*)\*’", r"*\1’*", text)
     text = re.sub(r"\*(op\. cit|loc\. cit)\*\.", r"*\1.*", text)      # the stop of op. cit. is italic too
     OUT.write_text(text, encoding="utf-8")
     LIST.write_text("# Italics found on the scan\n\nBy scripts/find_italics.py from the slant of each word. Mark a wrong "

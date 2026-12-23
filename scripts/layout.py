@@ -82,6 +82,9 @@ STRUCTURE = [
     (37, 23, 1, ["### 1. The Element of Awefulness"]),
     (44, 0, 1, ["### 2. The element of ‘Overpoweringness’ (‘majestas’)"]),
     (47, 17, 1, ["### 3. The Element of ‘Energy’ or Urgency"]),
+    (49, 12, 1, ["### 4. The ‘Wholly Other’"]),
+    (67, 15, 1, ["### The Law of the Association of Feelings"]),
+    (70, 6, 1, ["### Schematization"]),
     (49, 0, 4, ["## Chapter V: The Analysis of ‘Mysterium’", "{epigraph} Ein begriffener Gott ist kein Gott.",
                 "{epigraph} ‘A God comprehended is no God.’ (TERSTEEGEN.)"]),
     (55, 0, 2, ["## Chapter VI: 5. The Element of Fascination"]),
@@ -94,14 +97,14 @@ STRUCTURE = [
     (109, 0, 2, ["## Chapter XI: The Numinous in the New Testament"]),
     (121, 0, 2, ["## Chapter XII: The Numinous in Luther"]),
     (137, 0, 2, ["## Chapter XIII: The Two Processes of Development"]),
-    (140, 0, 3, ["## Chapter XIV: The Holy as an A Priori Category", "{subtitle} Part I"]),
+    (140, 0, 3, ["## Chapter XIV: The Holy as an a priori Category", "{subtitle} Part I"]),
     (145, 0, 2, ["## Chapter XV: Its Earliest Manifestations"]),
     (160, 0, 2, ["## Chapter XVI: The ‘Cruder’ Phases"]),
-    (164, 0, 3, ["## Chapter XVII: The Holy as an A Priori Category", "{subtitle} Part II"]),
+    (164, 0, 3, ["## Chapter XVII: The Holy as an a priori Category", "{subtitle} Part II"]),
     (171, 0, 3, ["## Chapter XVIII: The Manifestations of the ‘Holy’ and the Faculty of ‘Divination’"]),
     (183, 0, 2, ["## Chapter XIX: Divination in Primitive Christianity"]),
     (190, 0, 2, ["## Chapter XX: Divination in Christianity To-day"]),
-    (203, 0, 3, ["## Chapter XXI: History and the A Priori in Religion: Summary and Conclusion"]),
+    (203, 0, 3, ["## Chapter XXI: History and the a priori in Religion: Summary and Conclusion"]),
     (207, 0, 2, ["## Appendix I: Chrysostom on the Inconceivable in God"]),
     (217, 16, 1, ["### *The Numinous in Hymn and Liturgy*"]),
     (218, 25, 2, ["## Appendix III: Original Numinous Sounds"]),
@@ -316,6 +319,10 @@ def in_dictionary(w):
     return found
 
 
+NOTE_LINE = "\u2028"    # a line break within a note (notes are one line each): before each line of verse in a note
+                        # ("| " then the line) and before the prose that follows it
+
+
 # Words broken at a line end that the dictionary does not know (Latin, German, names), checked on the scan: JOIN
 # are one word, KEEP are hyphenated. proofreading/hyphens.md lists every hyphen kept at a line end.
 JOIN = {"christ-liche", "ge-schaffenheit", "geschöpf-lichkeit", "sid-dhāntā", "wahlverwandtschaf-ten", "affir-mantem",
@@ -420,6 +427,11 @@ def main():
                     flush()
                     m = NOTE_START.match(l)
                     cur = ["note", f"[{m.group(0).strip()}] {l[m.end():]}"]
+                elif cur and cur[0] == "note" and ind > VERSE_INDENT:
+                    # verse in a note: each line after a line separator and a bar, as "| " in the text
+                    cur[1] = cur[1].rstrip() + NOTE_LINE + "| " + l.strip()
+                elif cur and cur[0] == "note" and cur[1].rsplit(NOTE_LINE, 1)[-1].startswith("| "):
+                    cur[1] = cur[1].rstrip() + NOTE_LINE + l.strip()        # the prose again after the verse
                 elif cur and cur[0] == "note":
                     cur[1] = join_lines(cur[1], l, words)
                 else:

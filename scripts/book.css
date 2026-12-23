@@ -881,3 +881,37 @@ h3.subheading {
   font-style: italic;
   text-align: center;
 }
+
+/* The Idea of the Holy: the numbered verses of the Bhagavad-Gita (Appendix II), the list of Appendix XII, the
+   section heads under a chapter in the contents, and verse within a note */
+p.numbered-verse {
+  text-indent: -1.8em;
+  padding-left: 1.8em;
+  margin: 0.45em 0 0.45em 0.8em;
+}
+span.verse-num, span.item-num {
+  display: inline-block;
+  width: 1.8em;
+  text-indent: 0;
+  color: #8b6324;
+  font-size: 0.9em;
+}
+p.list-item {
+  text-indent: -1.8em;
+  padding-left: 1.8em;
+  margin: 0.2em 0 0.2em 0.8em;
+}
+span.toc-sub {
+  font-size: 0.88em;
+  font-style: italic;
+  padding-left: 1.2em;
+}
+aside.footnote span.note-line {
+  display: block;
+  padding-left: 2em;
+  text-indent: -1em;
+}
+aside.footnote span.note-prose {
+  display: block;
+  text-indent: 0;
+}

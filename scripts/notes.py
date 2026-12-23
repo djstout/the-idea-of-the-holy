@@ -29,7 +29,7 @@ PUNCT_SYMBOL = r"[!?]"     # a figure read as ! or ?: only after a stop or a clo
 # closing quotation mark, or drop it.
 MARKS = {
     15: [("justly noted! that", "justly noted⟨⟩ that")],
-    22: [("hailed divine’? To", "hailed divine’.⟨⟩ To")],
+    22: [("this way of thinking, ‘from", "this way of thinking,⟨⟩ ‘from"), ("hailed divine’? To", "hailed divine’.⟨⟩ To")],
     20: [("ethical import. A", "ethical import.⟨⟩ A")],
     34: [("outside the self.", "outside the self.⟨⟩")],
     47: [("passing into it.’", "passing into it.⟨⟩"), ("movement, 2 excitement", "movement,⟨⟩ excitement")],

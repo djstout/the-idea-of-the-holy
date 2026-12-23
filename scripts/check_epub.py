@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check a build: structure, links, footnotes, figures, page markers, and leftovers from the OCR.
 
-    python3 scripts/check_epub.py                     # checks build/Process and Reality.epub
+    python3 scripts/check_epub.py                     # checks build/The Idea of the Holy.epub
     python3 scripts/check_epub.py --show split_para   # lists the cases of one check
 
 Exits with 1 if anything structural is wrong or any leftover count is above zero.
@@ -17,7 +17,7 @@ from xml.dom import minidom
 
 from PIL import Image
 
-DEFAULT = Path(__file__).resolve().parent.parent / "build" / "Process and Reality.epub"
+DEFAULT = Path(__file__).resolve().parent.parent / "build" / "The Idea of the Holy.epub"
 
 
 def plain(s):
@@ -118,7 +118,8 @@ def main():
     print(f"  broken internal links     : {len(broken)}")
     for n, ref in broken[:15]:
         print(f"      {n} -> {ref}")
-    print(f"  chapters                  : {sum(1 for n in text_files if re.search(r'-ch[ivx]+[.]xhtml$', n))}")
+    print(f"  chapters, appendixes      : {sum(1 for n in text_files if re.search(r'/ch\d+[.]xhtml$', n))}, "
+          f"{sum(1 for n in text_files if re.search(r'/app\d+[.]xhtml$', n))}")
     print(f"  figures                   : {len(re.findall(r'class="figure[ "]', all_text))}")
     print(f"  footnotes                 : {notes} (markers {refs})")
     print(f"  page markers              : {all_text.count('epub:type=\"pagebreak\"')}")

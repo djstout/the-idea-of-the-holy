@@ -69,7 +69,8 @@ What is maintained in this book is, in fact, that religion is something not only
 + to Dr. Otto for his clear exposition of the unity of Religion through all the diversity of religions, and for his emphasis upon the objective significance of religious feeling, will be perhaps still more grateful to him for insisting that both elements in the harmony must be preserved.
 For in this, too, the argument of this book has something to offer to the thought of to-day. It would hardly be denied that the dominant movement of thought in this nearly completed first quarter of the twentieth century has been what has been called ‘humanistic’, and what might better be termed ‘anthropocentric’. In religion, as in other domains, we have learned to view things, in the phrase of a brilliant exponent of this way of thinking, ‘from the human end’; man, an ideal humanity, has come to be increasingly our measure. We see one example of this in such a popular religious philosophy as that of Mr. H. G. Wells, with its virtual apotheosis of the spirit of striving mankind and the sharp antagonism it introduces between the ‘God in man’ and the Veiled Being, the mysterious Power in Nature. It is only the former who has any religious significance for Mr. Wells. In such cases a standard less merely ethical may be employed than that which the moralistic tendency of the nineteenth century demanded, but it is far more a purely human standard. We need not repeat the taunt of the later nineteenth-century agnosticism which finds nothing in the God of traditional orthodoxy but ‘man’s giant shadow, hailed divine’? To say that religious thought to-day is too anthropocentric does not mean that it is thus crudely anthropomorphic. But it does suggest that by undue preoccupation with the human and the personal we may blind ourselves to that transcendent and supra-personal character of the deity which cannot be surrendered without a real loss to religion.
 Is it possible that once more in this too anthropocentric
-[1] Dr. L. P. Jacks. ? Sir William Watson, The Unknown God.
+[1] Dr. L. P. Jacks.
+[2] Sir William Watson, The Unknown God.
 
 <!-- Page 23 -->
 
@@ -247,7 +248,7 @@ In Goethe, as we shall see later, the same element of energy is emphasized in a 
 {epigraph} Ein begriffener Gott ist kein Gott.
 {epigraph} ‘A God comprehended is no God.’ (TERSTEEGEN.)
 WE gave to the object to which the numinous consciousness is directed the name ‘mysterium tremendum’, and we then set ourselves first to determine the meaning of the adjective ‘tremendum’—which we found to be itself only justified by analogy—because it is more easily analysed than the substantive idea ‘mysterium’. We have now to turn to this, and try, as best we may, by hint and suggestion, to get to a clearer apprehension of what it implies.
-4, The ‘Wholly Other’.
+### 4. The ‘Wholly Other’
 It might be thought that the adjective itself gives an explanation of the substantive; but this is not so. It is not merely analytical; it is a synthetic attribute to it; i. e. ‘tremendum’ adds something not necessarily inherent in ‘mysterium’. It is true that the reactions in consciousness that correspond to the one readily and spontaneously overflow into those that correspond to the other; in fact, any one sensitive to the use of words would commonly feel that the idea of ‘mystery’ (mysterium) is so closely bound up with its synthetic qualifying attribute ‘aweful’ (tremendum) that one can hardly say the former without catching an echo of the latter, ‘mystery’ almost of itself becoming ‘aweful mystery’ to us. But the passage from the one idea to the other need not by any means be always so easy. The elements of meaning implied in ‘awefulness’ and ‘mysteriousness’ are in themselves definitely different. The latter may so far preponderate in the religious consciousness, may stand out so
 
 <!-- Page 50 -->
@@ -371,7 +372,7 @@ The variations of meaning in the German word ungeheuer can be well illustrated f
 | Das Schaudern ist der Menschheit bestes Teil.
 | Wie auch die Welt ihm das Gefühl verteuere,
 | Ergriffen fühlt er tief das Ungeheuere.!
-[1] Awe is the best of man: howe’er the world’s Misprizing of the feeling would prevent us, Deeply we feel, once gripped, the weird Portentous, (GOETHE, Faust, Second Part, Act I, Sc. v.)
+[1] Awe is the best of man: howe’er the world’s | Misprizing of the feeling would prevent us, | Deeply we feel, once gripped, the weird Portentous, | (GOETHE, Faust, Second Part, Act I, Sc. v.)
 
 <!-- Page 66 -->
 
@@ -382,7 +383,7 @@ IN order to give an adequate account of this second aspect of the numinous, we w
 <!-- Page 67 -->
 
 + or magnitude in spatial extent. But these are obviously only conditions of, not the essence of, the impression of sublimity. A thing does not become sublime merely by being great. The concept itself remains unexplicated; it has in it something mysterious, and in this it is like that of ‘the numinous’. A second point of resemblance is that the sublime exhibits the same peculiar dual character as the numinous; it is at once daunting, and yet again singularly attracting, in its impress upon the mind. It humbles and at the same time exalts us, circumscribes and extends us beyond ourselves, on the one hand releasing in us a feeling analogous to fear, and on the other rejoicing us. So the idea of the sublime is closely similar to that of the numinous, and is well adapted to excite it and to be excited by it, while each tends to pass over into the other.
-The Law of the Association of Feelings.
+### The Law of the Association of Feelings
 As these expressions ‘excite’ and ‘pass over’ will later assume importance, and as the latter in particular is hedged about with misconceptions which are prominent in the modern doctrines of Evolution and give rise to quite erroneous conclusions, we will enter at once upon a closer consideration of them.
 It is a well-known and fundamental psychological law that ideas ‘attract’ one another, and that one will excite another and call it into consciousness, if it resembles it. An entirely similar law holds good with regard to feelings. A feeling, no less than an idea, can arouse its like in the mind; and the presence of the one in my consciousness may be the occasion for my entertaining the other at the same time. Further, just as in the case of ideas the law of reproduction by similarity leads to a mistaken substitution of ideas, so that I come to entertain an idea x, when y would have been the appropriate one, so we may be led to a corresponding substitution of feelings, and I may react with a feeling x to an impression to which the feeling y would normally correspond. Finally, I can pass from one feeling to another by an imperceptibly gradual transition, the one feeling x dying away little by
 
@@ -402,7 +403,7 @@ Such a power of stimulation characterizes the feeling of the sublime, in accorda
 <!-- Page 70 -->
 
 + the analogies it bears to the numinous feeling. But this is indubitably a stimulus that only makes its appearance late in the excitation-series, and it is probable that the feeling of the sublime is itself first aroused and disengaged by the precedent religious feeling—not from itself, but from the rational spirit of man and its a priori capacity.
-Schematization.
+### Schematization
 The ‘Association of Ideas’ does not simply cause the idea y to reappear in consciousness with the given idea occasionally only, it also sets up under certain circumstances lasting combinations and connexions between the two. And this is no less true of the association of feelings. Accordingly, we see religious feeling in permanent connexion with other feelings which are conjoined to it in accordance with this principle of Association It is, indeed, more accurate to say ‘conjoined’ than really ‘connected’, for such mere conjunctions or chance connexions according to laws of purely external analogy are to be distinguished from necessary connexions according to principles of true inward affinity and cohesion. An instance of a connexion of this latter kind—an example, indeed, of an inner a priori principle—is (following the theory of Kant) the connexion of the Category of Causality with its temporal ‘schema’, the temporal sequence of two successive events, which by being brought into connexion with the Category of Causality is known and recognized as a causal relation of the two. In this case analogy between the two—the category and the schema—has also a place, but it is not chance external resemblance but essential correspondence, and the fact that the two belong together is here a necessity of our reason. On the basis of such a necessity the temporal sequence ‘schematizes’ the category.
 Now the relation of the rational to the non-rational element in the idea of the holy or sacred is just such a one of ‘schematization’, and the non-rational numinous fact, schematized by the rational concepts we have suggested above, yields us the complex category of ‘holy’ itself, richly charged and complete and in its fullest meaning. And that the schematism
 
@@ -695,7 +696,7 @@ In St. John, no less than in St. Paul, there is a strong strain of the numinous.
 
 + it; 1 and justly so, for only in Christianity do they win home. But what is this ‘light’ and this ‘life’? Not to feel what they are is to be made of wood, but none can express it. They are a sheer abounding overplus of the non-rational element in religion.
 And the same is true even of that saying of St. John to which the ‘Rationalists’ are so specially fond of referring: ‘God is a Spirit’ (John iv. 24). This was the text on account of which Hegel held Christianity to be the highest because the most truly spiritual (geistig) religion. But Hegel meant by ‘spirit’ the ‘absoluté reason’. St. John when he speaks of πνεῦμα is not thinking of ‘absolute reason’ but of that which is in absolute contrast to everything of ‘the world’ and ‘the flesh’, the utterly mysterious and miraculous heavenly Being who surpasses all the understanding and reason of the ‘natural’ man. He is thinking of that ‘Spirit’ which ‘bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh and whither it goeth’—the Spirit which just on that account is not confined to Zion or Gerizim, and whose worship is only for those who are themselves ‘in spirit and in truth’. So that this saying, apparently wholly ‘rational’ in import, is itself the strongest and clearest indication of the non-rational element in the Biblical idea of God.
-[1] And thereby drains these religions of their life-blood, according to ‘the right of the stronger’. And henceforth these elements belong to Christianity indissolubly as its very own. For Wenn starke Geisteskraft Die Elemente An sich herangerafft: Kein Engel trennte Geeinte Zwienatur Der innigen Beiden—and still less can the criticism of scholars! [‘When the vigour of the spirit has gathered the elements into itself, then may no angel sunder the double nature now made single of the united twain.’]
+[1] And thereby drains these religions of their life-blood, according to ‘the right of the stronger’. And henceforth these elements belong to Christianity indissolubly as its very own. For | Wenn starke Geisteskraft | Die Elemente | An sich herangerafft: | Kein Engel trennte | Geeinte Zwienatur | Der innigen Beiden— and still less can the criticism of scholars! [‘When the vigour of the spirit has gathered the elements into itself, then may no angel sunder the double nature now made single of the united twain.’]
 
 <!-- Page 121 -->
 
@@ -834,7 +835,7 @@ And this process of rationalization and moralization of the numinous, as it grow
 
 <!-- Page 140 -->
 
-## Chapter XIV: The Holy as an A Priori Category
+## Chapter XIV: The Holy as an a priori Category
 {subtitle} Part I
 IT follows from what has been said that the ‘holy’ in the fullest sense of the word is a combined, complex category, the combining elements being its rational and non-rational components. But in both—and the assertion must be strictly maintained against all Sensationalism and Naturalism—it is a purely a priori category.
 The rational ideas of Absoluteness, Completion, Necessity, and Substantiality, and no less so those of the good as an objective value, objectively binding and valid, are not to be ‘evolved’ from any sort of sense-perception. And the notions of ‘epigenesis’, ‘heterogony’, or whatever other expression we may choose to denote our compromise and perplexity, only serve to conceal the problem, the tendency to take refuge in a Greek terminology being here, as so often, nothing but an avowal of one’s own insufficiency. Rather, seeking to account for the ideas in question, we are referred away from all sense-experience back to an original and underivable capacity of the mind implanted in the ‘pure reason’ independently of all perception.
@@ -935,7 +936,7 @@ The German expression Es spukt hier (literally, it haunts here) is also instruct
 but also with genuine ‘ghostly’ emotions. The faint shiver that may accompany such states of mind is not unrelated to the feeling of ‘creeping flesh’, whose numinous character we have already considered (p. 16). In its efforts to derive ‘daemon’ and ‘god’ forcibly from ‘souls’ and ‘spirits’, animism is looking the wrong way. It would be, at any rate, on the right path if it maintained that they are haunting apparitions.
 This is partially proved by certain ancient, still extant terms, which long ago had reference to the original awe of the haunting spirit (in the good sense), and later grew to become designations both of the lowest and the highest forms of ‘awe’. Such a term is the enigmatical word ‘asura’ in Sanskrit.
 [+] Ps. xxvi. 8: ‘the place where Thine honour dwelleth’ by translating it: ‘the places haunted by Thy majesty’. The Shekīnah is properly the haunting presence of Yahweh in the Temple at Jerusalem.
-[1] Schiller, Die Kraniche des Ibykus (The Cranes of Ibykus): ‘And to Poseidon’s grove of pine With awe devout he enters in.’
+[1] Schiller, Die Kraniche des Ibykus (The Cranes of Ibykus): | ‘And to Poseidon’s grove of pine | With awe devout he enters in.’
 
 <!-- Page 157 -->
 
@@ -981,7 +982,7 @@ The ‘crude’ stage is transcended as the numen reveals ‘itself’ (i. e. be
 
 <!-- Page 164 -->
 
-## Chapter XVII: The Holy as an A Priori Category
+## Chapter XVII: The Holy as an a priori Category
 {subtitle} Part II
 WE conclude, then, that not only the rational but also the non-rational elements of the complex category of ‘holiness’ are a priori elements and each in the same degree. Religion is not in vassalage either to morality or teleology, ‘ethos’ or ‘telos’, and does not draw its life from postulates; and its non-rational content has, no less than its rational, its own independent roots in the hidden depths of the spirit itself.
 But the same a priori character belongs, in the third place, to the connexion of the rational and the non-rational elements in religion, their inward and necessary union. The histories of religion recount indeed, as though it were something axiomatic, the gradual interpretation of the two, the process by which ‘the divine’ is charged and filled out with ethical meaning. And this process is, in fact, felt as something axiomatic, something whose inner necessity we feel to be self-evident. But then this inward self-evidence is a problem in itself; we are forced to assume an obscure, a priori knowledge of the necessity of this synthesis, combining rational and non-rational. For it is not by any means a logical necessity. How should it be logically inferred from the still ‘crude’, half-daemonic character of a moon-god or a sun-god or a numen attached to some locality, that he is a guardian and guarantor of the oath and of honourable dealing, of hospitality, of the sanctity of marriage, and of duties to tribe and clan? How should it be inferred that he is a god who decrees happiness and misery, participates in the concerns of the tribe, provides for its well-being, and directs the course of destiny and history? Whence comes this most surprising of all the facts in the history of religion, that
@@ -1059,7 +1060,7 @@ No intellectual, dialectical dissection or justification of such intuition is po
 | Und wecket der dunklen Gefühle Gewalt,
 | Die im Herzen wunderbar schliefen.?
 [1] Op. cit., p. 53. \
-[*] “It waketh the power of feelings obscure That in the heart wondrously slumbered.’ (SCHILLER: Der Graf von Habsburg.)
+[*] “It waketh the power of feelings obscure | That in the heart wondrously slumbered.’ | (SCHILLER: Der Graf von Habsburg.)
 
 <!-- Page 177 -->
 
@@ -1070,7 +1071,7 @@ Or again:
 | Wandelt bei der Nacht. 1
 On the other hand, those judgements that spring from pure contemplative feeling also resemble judgements of aesthetic taste in claiming, like them, objective validity, universality, and necessity. The apparently subjective and personal character of the judgement of taste, expressed in the maxim: ‘De gustibus non disputandum’, simply amounts to this, that tastes of different degrees of culture and maturity are first compared, then so opposed one to the other that agreement is impossible. But unanimity, even in judgements of taste, grows and strengthens in the measure in which the taste matures with exercise; so that even here, despite the proverb, there is the possibility of taste being expounded and taught, the possibility of a continually improving appreciation, of convincement and conviction. And if this is true of the judgement arising from aesthetic feeling in the narrower sense, it is at least equally true of the judgement arising from ‘contemplation’. Where, on the basis of a real talent in this direction, ‘contemplation’ grows by careful exercise in depth and inwardness, there what one man feels can be ‘expounded’ and ‘brought to consciousness’ in another: one man can both educate himself to a genuine and true manner of feeling and be the means of bringing others to the same point; and that is what corresponds in the domain of ‘contemplation’ to the part played by argument and persuasion in that of logical conviction.
 Schleiermacher’s exposition of his great discovery suffers from two defects. We will consider one of them here, leaving the other to the next chapter. Schleiermacher, then, naively and unreflectingly assumes this faculty or capacity of ‘divination’ to be a universal one. In point of fact it is not
-[1] ‘What beyond our conscious knowing Or our thought’s extremest span Threads by night the labyrinthine Pathways of the breast of man.’ (GOETHE: An den Mond.)
+[1] ‘What beyond our conscious knowing | Or our thought’s extremest span | Threads by night the labyrinthine | Pathways of the breast of man.’ | (GOETHE: An den Mond.)
 
 <!-- Page 178 -->
 
@@ -1231,7 +1232,7 @@ There can naturally be no defence of the worth and validity
 
 <!-- Page 203 -->
 
-## Chapter XXI: History and the A Priori in Religion: Summary and Conclusion
+## Chapter XXI: History and the a priori in Religion: Summary and Conclusion
 WE have considered ‘the holy’ on the one hand as an a priori category of mind, and on the other as manifesting itself in outward appearance. The contrast here intended is exactly the same as the common contrast of inner and outer, general and special revelation. And if we take ‘reason’ (ratio) as an inclusive term for all cognition which arises in the mind from principles native to it, in contrast to those based upon facts of history, then we may say that the distinction between holiness as an a priori category and holiness as revealed in outward appearance is much the same as that between ‘reason’ (in this wide sense) and history.
 Every religion which, so far from being a mere faith in traditional authority, springs from personal assurance and inward convincement (i. e. from an inward first-hand cognition of its truth)—as Christianity does in a unique degree—must presuppose principles in the mind enabling it to be independently recognized as true.! But these principles must be a priori ones, not to be derived from ‘experience’ or ‘history’. It has little meaning, however edifying it may sound, to say that they are inscribed upon the heart by the pencil of the Holy Spirit ‘in history’. For whence comes the assurance that it was the pencil of the ‘Holy Spirit’ that wrote, and not that of a deceiving spirit of imposture, or of the ‘tribal fantasy’ of anthropology? Such an assertion is itself a
 [1] The attestation of such principles is the ‘testimonium Spiritus Sancti internum’ of which we have already spoken. And this must clearly be itself immediate and self-warranted, else there would be need of another ‘witness of the Holy Spirit’ to attest the truth of the first, and so on ad infinitum.
